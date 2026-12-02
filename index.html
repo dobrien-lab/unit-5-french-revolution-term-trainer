@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152746">
+  <meta name="description" content="Study and practice key terms from Unit 5, from the Old Regime through Napoleon.">
+  <title>Unit 5 French Revolution Key Terms</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="hero" id="top">
+    <div class="tricolor" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Unit 5 French Revolution Key Terms home">
+        <span class="brand-mark" aria-hidden="true">FR</span>
+        <span>Unit 5 Key Terms</span>
+      </a>
+      <div class="nav-actions">
+        <button class="nav-tab is-active" type="button" data-view="study" aria-pressed="true">Study cards</button>
+        <button class="nav-tab" type="button" data-view="train" aria-pressed="false">Train</button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">World History · Unit 5</p>
+      <h1>The French Revolution<br><span>Key Terms</span></h1>
+      <p class="hero-copy">Learn the people, institutions, actions, and turning points that carried France from the Old Regime through Napoleon.</p>
+      <div class="hero-stats" aria-label="Trainer contents">
+        <div><strong>19</strong><span>study cards</span></div>
+        <div><strong>4</strong><span>historical phases</span></div>
+        <div><strong>10</strong><span>questions per round</span></div>
+      </div>
+    </div>
+
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="date date-one">1789</div>
+      <div class="date date-two">1793</div>
+      <div class="date date-three">1799</div>
+      <div class="rosette">RF</div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="view is-visible" id="study-view" aria-labelledby="study-title">
+      <details class="proficiency-panel">
+        <summary>
+          <span><b>Unit proficiency map</b><small>See the eight skills these terms help you master</small></span>
+          <span class="summary-chip">8 skills</span>
+        </summary>
+        <ol>
+          <li>Analyze the political, social, and economic causes of the Revolution and the grievances of the Third Estate.</li>
+          <li>Identify the key events of 1789 and evaluate the Revolution as a broad popular revolt.</li>
+          <li>Define positions on the political spectrum.</li>
+          <li>Evaluate the moderate Revolution’s achievements and the problems that caused its fall.</li>
+          <li>Explain the Reign of Terror and judge whether the radical phase betrayed revolutionary ideals.</li>
+          <li>Assess Napoleon’s rise and evaluate his leadership of France.</li>
+          <li>Analyze the factors that led to Napoleon’s fall.</li>
+          <li>Discuss Napoleon’s impact on nationalism and revolutionary ideas in nineteenth-century Europe.</li>
+        </ol>
+      </details>
+
+      <div class="phase-roadmap" aria-label="Unit timeline">
+        <div><span>Before 1789</span><b>Old Regime</b><small>Causes and grievances</small></div>
+        <div><span>1789–1792</span><b>Moderate phase</b><small>Rights and constitutional change</small></div>
+        <div><span>1792–1794</span><b>Radical phase</b><small>Republic and Terror</small></div>
+        <div><span>1799–1815</span><b>Napoleon</b><small>Order, reform, and empire</small></div>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Start here</p>
+          <h2 id="study-title">Key terms in context</h2>
+          <p>Learn what each term means, why it matters, and which unit skill it helps explain.</p>
+        </div>
+        <div class="legend" aria-label="Card legend">
+          <span><i class="dot meaning"></i>Meaning</span>
+          <span><i class="dot significance"></i>Why it matters</span>
+          <span><i class="dot skill"></i>Skill link</span>
+        </div>
+      </div>
+
+      <div class="study-tools" aria-label="Study card controls">
+        <label class="search-box">
+          <span class="sr-only">Search cards</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.4-4.4m2.4-5.1a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+          <input id="search" type="search" placeholder="Search a term, event, date, or idea…" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter cards by phase">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="background">Causes &amp; 1789</button>
+          <button class="filter" type="button" data-filter="moderate">Moderate</button>
+          <button class="filter" type="button" data-filter="radical">Radical</button>
+          <button class="filter" type="button" data-filter="napoleon">Napoleon</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="card-grid" id="card-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div aria-hidden="true">?</div>
+        <h3>No cards found</h3>
+        <p>Try another search word or choose a different phase.</p>
+      </div>
+    </section>
+
+    <section class="view" id="train-view" aria-labelledby="train-title" hidden>
+      <div class="section-heading train-heading">
+        <div>
+          <p class="kicker">Recall, do not just reread</p>
+          <h2 id="train-title">Training round</h2>
+          <p>Choose a focus, answer ten questions, and use the explanation after every answer.</p>
+        </div>
+        <div class="best-score">
+          <span>Best score</span>
+          <strong id="best-score">0/10</strong>
+        </div>
+      </div>
+
+      <div class="trainer-layout">
+        <aside class="trainer-settings" aria-label="Training settings">
+          <h3>Choose your focus</h3>
+          <div class="focus-options" role="radiogroup" aria-label="Question focus">
+            <button type="button" class="focus is-active" data-focus="mixed" role="radio" aria-checked="true">
+              <span class="focus-icon">✦</span><span><b>Mixed review</b><small>All question types</small></span>
+            </button>
+            <button type="button" class="focus" data-focus="meaning" role="radio" aria-checked="false">
+              <span class="focus-icon">M</span><span><b>Meaning</b><small>Match the definition</small></span>
+            </button>
+            <button type="button" class="focus" data-focus="significance" role="radio" aria-checked="false">
+              <span class="focus-icon">W</span><span><b>Why it matters</b><small>Explain importance</small></span>
+            </button>
+            <button type="button" class="focus" data-focus="timeline" role="radio" aria-checked="false">
+              <span class="focus-icon">T</span><span><b>Timeline</b><small>Place it in context</small></span>
+            </button>
+          </div>
+          <button class="primary-button" id="new-round" type="button">Start a new round</button>
+          <p class="privacy-note">Progress stays in this browser. No sign-in is needed.</p>
+        </aside>
+
+        <div class="quiz-shell">
+          <div class="quiz-topline">
+            <div class="progress-label"><span id="question-number">Ready</span><span id="score-label">Score: 0</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Round progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+              <span id="progress-bar"></span>
+            </div>
+          </div>
+
+          <div class="quiz-welcome" id="quiz-welcome">
+            <div class="welcome-seal" aria-hidden="true">1789</div>
+            <h3>Ready to train?</h3>
+            <p>Pick a focus, then start a ten-question round. Every answer includes a short explanation.</p>
+            <button class="primary-button compact" id="welcome-start" type="button">Begin mixed review</button>
+          </div>
+
+          <div id="quiz-card" hidden>
+            <div class="quiz-prompt-row">
+              <div class="mini-marker" id="quiz-marker" aria-hidden="true"></div>
+              <div>
+                <p class="question-type" id="question-type"></p>
+                <h3 id="question-text"></h3>
+              </div>
+            </div>
+            <div class="answer-grid" id="answer-grid"></div>
+            <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
+            <button class="primary-button next-button" id="next-question" type="button" hidden>Next question</button>
+          </div>
+
+          <div class="round-summary" id="round-summary" hidden>
+            <div class="summary-score" id="summary-score">0/10</div>
+            <h3 id="summary-title">Round complete</h3>
+            <p id="summary-copy"></p>
+            <div class="summary-actions">
+              <button class="primary-button compact" id="again" type="button">Try another round</button>
+              <button class="secondary-button" id="review-cards" type="button">Review the cards</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Unit 5 French Revolution Key Terms</strong></p>
+    <p>Study the term, connect the idea, then practice retrieval.</p>
+  </footer>
+
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close details">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
